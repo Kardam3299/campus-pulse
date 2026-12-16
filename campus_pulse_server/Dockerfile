@@ -14,6 +14,10 @@ RUN printf '%s\n' \
   '  sdk: ^3.12.2' \
   'workspace:' \
   '  - campus_pulse_server' \
+  'dependency_overrides:' \
+  '  relic_core: 2.0.0' \
+  '  relic_io: 2.0.0' \
+  '  relic_headers: 2.0.0' \
   > pubspec.yaml
 RUN dart pub get
 
