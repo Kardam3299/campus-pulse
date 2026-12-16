@@ -1,0 +1,25 @@
+emailIdp:
+  - startOtpLogin:
+  - verifyOtpLoginCode:
+  - finishOtpLogin:
+  - finishOtpRegistration:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+greeting:
+  - hello:
+pulse:
+  - getSnapshot:
+  - watchPulse:
+  - checkIn:
+  - createSignal:
+  - toggleBoost:
+  - toggleRsvp:
+  - resolveSignal:

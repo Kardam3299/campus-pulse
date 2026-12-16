@@ -1,0 +1,16 @@
+name: _
+publish_to: none
+
+environment:
+  sdk: '^3.12.2'
+
+workspace:
+  - campus_pulse_client
+  - campus_pulse_server
+  - campus_pulse_flutter
+
+dependency_overrides:
+  relic_core: 2.0.0
+  relic_io: 2.0.0
+  relic_headers: 2.0.0
+

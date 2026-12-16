@@ -1,0 +1,10 @@
+class: PulseEvent
+fields:
+  eventType: String
+  zone: CampusZone?
+  signal: CampusSignal?
+  checkIn: ZoneCheckIn?
+  removedSignalId: int?
+  campusEnergyScore: int
+  totalActiveStudents: int
+  timestamp: DateTime

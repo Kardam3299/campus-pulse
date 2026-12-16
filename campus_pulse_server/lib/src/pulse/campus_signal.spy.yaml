@@ -1,0 +1,21 @@
+class: CampusSignal
+table: campus_signal
+fields:
+  zoneId: int, relation(parent=campus_zone, onDelete=Cascade)
+  zoneName: String
+  title: String
+  description: String
+  category: SignalCategory
+  authorUserId: UuidValue?
+  authorName: String
+  boostCount: int, default=0
+  rsvpCount: int, default=0
+  spotsLeft: int?
+  expiresAt: DateTime
+  createdAt: DateTime, default=now
+  isActive: bool, default=true
+indexes:
+  campus_signal_zone_idx:
+    fields: zoneId
+  campus_signal_active_idx:
+    fields: isActive

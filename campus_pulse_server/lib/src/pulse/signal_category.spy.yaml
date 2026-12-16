@@ -1,0 +1,7 @@
+enum: SignalCategory
+values:
+  - studySquad
+  - freePerks
+  - spotAlert
+  - jamSession
+  - helpNeeded

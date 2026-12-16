@@ -1,0 +1,9 @@
+class: PulseSnapshot
+fields:
+  zones: List<CampusZone>
+  signals: List<CampusSignal>
+  recentCheckIns: List<ZoneCheckIn>
+  boostedSignalIds: List<int>
+  rsvpedSignalIds: List<int>
+  campusEnergyScore: int
+  totalActiveStudents: int

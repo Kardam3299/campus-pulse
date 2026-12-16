@@ -1,0 +1,19 @@
+class: CampusZone
+table: campus_zone
+fields:
+  name: String
+  buildingCode: String
+  category: String
+  crowdLevel: int
+  noiseLevel: String
+  seatsAvailable: int
+  powerOutlets: bool
+  activeCheckIns: int, default=0
+  vibeSummary: String
+  latitudeOffset: double
+  longitudeOffset: double
+  updatedAt: DateTime, default=now
+indexes:
+  campus_zone_code_idx:
+    fields: buildingCode
+    unique: true

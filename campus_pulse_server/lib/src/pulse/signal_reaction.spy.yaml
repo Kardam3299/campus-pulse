@@ -1,0 +1,11 @@
+class: SignalReaction
+table: signal_reaction
+fields:
+  signalId: int, relation(parent=campus_signal, onDelete=Cascade)
+  actorKey: String
+  reactionType: String
+  createdAt: DateTime, default=now
+indexes:
+  signal_reaction_unique_idx:
+    fields: signalId, actorKey, reactionType
+    unique: true

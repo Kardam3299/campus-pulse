@@ -1,0 +1,15 @@
+class: ZoneCheckIn
+table: zone_checkin
+fields:
+  zoneId: int, relation(parent=campus_zone, onDelete=Cascade)
+  userId: UuidValue?
+  userName: String
+  crowdEstimate: int
+  noiseLevel: String
+  note: String?
+  createdAt: DateTime, default=now
+indexes:
+  zone_checkin_zone_idx:
+    fields: zoneId
+  zone_checkin_created_idx:
+    fields: createdAt

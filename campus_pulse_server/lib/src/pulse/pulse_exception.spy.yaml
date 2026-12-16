@@ -1,0 +1,4 @@
+exception: PulseException
+fields:
+  message: String
+  code: String
